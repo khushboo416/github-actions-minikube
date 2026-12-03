@@ -28,7 +28,7 @@ jobs:
       run: |
         kubectl apply -f k8s-node-app.yaml
 
-       - name: Test service URLs
+    - name: Test service URLs
       run: |
         echo "Checking deployment:"
         kubectl get deployment nodejs-app
